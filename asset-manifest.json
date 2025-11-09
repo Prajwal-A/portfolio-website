@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/static/css/main.dd84a3a0.css",
+    "main.js": "/static/js/main.0a34c177.js",
+    "static/js/488.8b64e9f5.chunk.js": "/static/js/488.8b64e9f5.chunk.js",
+    "static/media/about-boy.jpg": "/static/media/about-boy.d78930096a23fd1520bf.jpg",
+    "static/media/11122021 Prajwal G Alewoor_page-0001.jpg": "/static/media/11122021 Prajwal G Alewoor_page-0001.4ae16e814a0a4e116de3.jpg",
+    "static/media/Cloud computing.jpg": "/static/media/Cloud computing.e38dd3969ab1d8413a34.jpg",
+    "static/media/Prajwal G Alewoor - Deep Learning workshop Certificate_page-0001.jpg": "/static/media/Prajwal G Alewoor - Deep Learning workshop Certificate_page-0001.3b34c3fd991d62f02b0c.jpg",
+    "static/media/Web Dev phaseshift_page-0001.jpg": "/static/media/Web Dev phaseshift_page-0001.9575fece5b80bfcdaedf.jpg",
+    "static/media/mathmania.jpg": "/static/media/mathmania.93e88d49497b5b867eb7.jpg",
+    "static/media/PRAJWAL G ALEWOOR - Simulation Tools_page-0001.jpg": "/static/media/PRAJWAL G ALEWOOR - Simulation Tools_page-0001.f4efbc742c53b3358d30.jpg",
+    "static/media/CERTIFICATE_LANDING_PAGE~9K7UHXT8CHRG.jpeg": "/static/media/CERTIFICATE_LANDING_PAGE~9K7UHXT8CHRG.93843a7fd49bd99c2080.jpeg",
+    "static/media/cv.pdf": "/static/media/cv.f67768037178872b14e7.pdf",
+    "static/media/RapidMiner.png": "/static/media/RapidMiner.6c5d99cfbb038f517153.png",
+    "static/media/portfolio1.png": "/static/media/portfolio1.4a5b464f705863002a03.png",
+    "static/media/happy-boy.png": "/static/media/happy-boy.4f461027aad2a96b79aa.png",
+    "static/media/portfolio2.jpg": "/static/media/portfolio2.62014f9072dead660660.jpg",
+    "static/media/portfolio3.png": "/static/media/portfolio3.f16aaef9a38ca150314a.png",
+    "static/media/portfolio4.png": "/static/media/portfolio4.dca825e6564e218aaebd.png",
+    "static/media/portfolio6.png": "/static/media/portfolio6.62a3ff4f3123f35db0bb.png",
+    "static/media/png-clipart-havells-logo-industry-electricity-company-marketing-text-electrical-switches.png": "/static/media/png-clipart-havells-logo-industry-electricity-company-marketing-text-electrical-switches.efb03e9ad9035b002b6c.png",
+    "index.html": "/index.html",
+    "main.dd84a3a0.css.map": "/static/css/main.dd84a3a0.css.map",
+    "main.0a34c177.js.map": "/static/js/main.0a34c177.js.map",
+    "488.8b64e9f5.chunk.js.map": "/static/js/488.8b64e9f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dd84a3a0.css",
+    "static/js/main.0a34c177.js"
+  ]
+}
